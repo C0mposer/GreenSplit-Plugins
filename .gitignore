@@ -1,4 +1,5 @@
 __pycache__/
 *.py[cod]
+!plugins/music-display/vendor/**/*.pyd
 dist/
 *.zip

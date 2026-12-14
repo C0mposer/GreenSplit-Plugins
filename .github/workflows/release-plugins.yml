@@ -6,6 +6,7 @@ on:
       - "resets-today-v*"
       - "runs-since-pb-v*"
       - "number-of-paces-v*"
+      - "music-display-v*"
 
 permissions:
   contents: write
@@ -46,6 +47,10 @@ jobs:
             number-of-paces-v*)
               echo "PLUGIN_NAME=Number of Paces" >> "$GITHUB_ENV"
               echo "PLUGIN_SLUG=number-of-paces" >> "$GITHUB_ENV"
+              ;;
+            music-display-v*)
+              echo "PLUGIN_NAME=Music Display Plugin" >> "$GITHUB_ENV"
+              echo "PLUGIN_SLUG=music-display" >> "$GITHUB_ENV"
               ;;
             *)
               exit 1

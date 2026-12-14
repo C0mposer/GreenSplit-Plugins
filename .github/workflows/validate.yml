@@ -29,7 +29,11 @@ jobs:
           plugins/runs-since-pb/main.py
           plugins/runs-since-pb/tests/test_plugin.py
           plugins/number-of-paces/main.py
-          plugins/number-of-paces/tests/test_plugin.py
+          plugins/music-display/main.py
+          plugins/music-display/audio_spectrum.py
+          plugins/music-display/media_renderer.py
+          plugins/music-display/media_session.py
+          plugins/music-display/transitions.py
           tools/package_plugins.py
 
       - name: Build release archives
@@ -37,6 +41,7 @@ jobs:
           python tools/package_plugins.py --plugin resets-today
           python tools/package_plugins.py --plugin runs-since-pb
           python tools/package_plugins.py --plugin number-of-paces
+          python tools/package_plugins.py --plugin music-display
 
       - name: Validate catalog metadata
         run: |
@@ -48,7 +53,7 @@ jobs:
           root = Path.cwd()
           catalog = json.loads((root / "plugins.json").read_text(encoding="utf-8"))
           entries = catalog["plugins"]
-          assert len(entries) == 3
+          assert len(entries) == 4
           for entry in entries:
               slug = entry["repository"].rsplit("/", 1)[-1]
               manifest = tomllib.loads(
