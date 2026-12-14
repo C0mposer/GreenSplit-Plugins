@@ -74,6 +74,30 @@
         "tag": "number-of-paces-v1.0.0",
         "asset": "Number.of.Paces.zip"
       }
+    },
+    {
+      "id": "com.greensplit.spotify",
+      "name": "Music Display Plugin",
+      "version": "2.0.7",
+      "author": "wafflewizard1",
+      "summary": "Show cover art and a spectrogram for your currently playing media.",
+      "description": "Hooks into your currently playing media on Windows and Linux to show cover art and a spectrogram.",
+      "trust": "community",
+      "featured": false,
+      "downloads": 0,
+      "updated_at": "2026-12-14T00:00:00Z",
+      "accent": "#55DD77",
+      "tags": [
+        "Media",
+        "Information"
+      ],
+      "repository": "https://github.com/wafflewizard1/GreenSplit-Music-Display",
+      "release_url": "https://github.com/wafflewizard1/GreenSplit-Music-Display/releases/download/v2.0.7/greensplit-music-display-2.0.7.zip",
+      "github_release": {
+        "repository": "wafflewizard1/GreenSplit-Music-Display",
+        "tag": "v2.0.7",
+        "asset": "greensplit-music-display-2.0.7.zip"
+      }
     }
   ]
 }
